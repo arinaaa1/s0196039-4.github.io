@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Астрономический портал — Исследование космоса</title>
+    <meta name="description" content="Информационный портал об астрономии, планетах и космических исследованиях">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="bg-dark text-white py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-6 col-md-3">
+                    <div class="logo">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iOCIgZmlsbD0iIzAwN2JmZiIvPgo8cGF0aCBkPSJNMTIgMTJIMjhWMjhIMTJWMjhaIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiLz4KPHBhdGggZD0iTTE2IDE2SDI0VjI0SDE2VjE2WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+" alt="Логотип" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6 col-md-9">
+                    <nav class="navbar navbar-expand-md">
+                        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item"><a class="nav-link" href="#home">Главная</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#planets">Планеты</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container-fluid px-3 px-md-4 py-4">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="text-center mb-4 mb-md-5">Астрономический портал</h1>
+            </div>
+        </div>
+
+        <section class="mb-4 mb-md-5">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="mb-3 mb-md-4">Полезные ссылки по астрономии</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Основные ресурсы</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    1) Абсолютная гиперссылка (http) на главную <code>nasa.gov</code> —
+                                    <a href="http://nasa.gov/" target="_blank" class="text-decoration-none">NASA</a>
+                                </li>
+                                <li class="mb-2">
+                                    2) Абсолютная гиперссылка (https) на главную <code>esa.int</code> —
+                                    <a href="https://esa.int/" target="_blank" class="text-decoration-none">ESA</a>
+                                </li>
+                                <li class="mb-2">
+                                    3) Ссылка-изображение —
+                                    <a href="https://www.space.com/" target="_blank" title="Перейти на Space.com" class="text-decoration-none">
+                                        <img src="https://via.placeholder.com/150x90/1a1a2e/ffffff?text=Space.com" alt="Space.com" class="img-fluid rounded">
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    4) <a href="/planets.html" class="text-decoration-none">Сокращённая (корневая) ссылка на внутреннюю страницу</a>
+                                </li>
+                                <li class="mb-2">
+                                    5) Сокращённая ссылка на главную страницу —
+                                    <a href="/" class="text-decoration-none">Астрономический портал</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Исследования и открытия</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    6) Ссылка на фрагмент текущей страницы —
+                                    <a href="#planets" class="text-decoration-none">к разделу о планетах</a>
+                                </li>
+                                <li class="mb-2">
+                                    7) <a href="/search.html?topic=exoplanets&type=research&year=2024" class="text-decoration-none">Ссылка с тремя параметрами в URL</a>
+                                </li>
+                                <li class="mb-2">
+                                    8) <a href="/article.html?id=42" class="text-decoration-none">Ссылка с параметром id в URL</a>
+                                </li>
+                                <li class="mb-2">
+                                    9) Относительная ссылка на страницу в текущем каталоге —
+                                    <a href="./telescopes" class="text-decoration-none">Телескопы</a>
+                                </li>
+                                <li class="mb-2">
+                                    10) <a href="research/observations.html" class="text-decoration-none">Относительная ссылка на страницу в каталоге research</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-3">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">Дополнительные материалы</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    11) <a href="../space-missions.html" class="text-decoration-none">Относительная ссылка на страницу уровнем выше</a>
+                                </li>
+                                <li class="mb-2">
+                                    12) <a href="../../universe.html" class="text-decoration-none">Относительная ссылка на страницу двумя уровнями выше</a>
+                                </li>
+                                <li class="mb-2">
+                                    13) <a href="https://ru.wikipedia.org/wiki/Астрономия" target="_blank" title="Статья об астрономии в Википедии" class="text-decoration-none">Контекстная ссылка в тексте абзаца</a>
+                                </li>
+                                <li class="mb-2">
+                                    14) Ссылка на фрагмент страницы стороннего сайта —
+                                    <a href="https://ru.wikipedia.org/wiki/Планета#Классификация" target="_blank" class="text-decoration-none">Статья о планетах — фрагмент «Классификация»</a>
+                                </li>
+                                <li class="mb-2">
+                                    15) Ссылки из прямоугольных и круглых областей картинки (map)
+                                    <div class="mt-2">
+                                        <img src="https://via.placeholder.com/300x180/0f3460/ffffff?text=Star+Map" alt="Пример image map с кругом и квадратом" class="img-fluid rounded" usemap="#star-map">
+                                        <map name="star-map">
+                                            <!-- Прямоугольная область: x1,y1,x2,y2 -->
+                                            <area shape="rect" coords="10,10,140,80" href="https://www.stellarium.org/" alt="Stellarium" target="_blank">
+                                            <!-- Круглая область: centerX,centerY,radius -->
+                                            <area shape="circle" coords="220,90,40" href="https://ru.wikipedia.org/wiki/Созвездие" alt="Созвездия" target="_blank">
+                                        </map>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-12">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Технические ссылки</h5>
+                            <div class="row">
+                                <div class="col-12 col-md-6">
+                                    <ul class="list-unstyled">
+                                        <li class="mb-2">
+                                            16) Ссылка с пустым <code>href</code> —
+                                            <a href="" class="text-decoration-none">пустая ссылка</a>
+                                        </li>
+                                        <li class="mb-2">
+                                            17) Ссылка без <code>href</code> —
+                                            <a class="text-decoration-none">без href</a>
+                                        </li>
+                                        <li class="mb-2">
+                                            18) Ссылка, по которой запрещён переход поисковикам —
+                                            <a href="https://example.com/paid" rel="nofollow" target="_blank" class="text-decoration-none">nofollow ссылка</a>
+                                        </li>
+                                        <li class="mb-2">
+                                            19) Запрещённая для индексации поисковиками —
+                                            <!-- Yandex поддерживает контейнер noindex для запрета индексации конкретного фрагмента -->
+                                            <span class="noindex"><a href="https://example.com/private" target="_blank" class="text-decoration-none">noindex ссылка</a></span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <p>20) Нумерованный список ссылок с подписями <code>title</code>:</p>
+                                    <ol>
+                                        <li><a href="https://stellarium.org/" title="Бесплатная программа для наблюдения звездного неба" target="_blank" class="text-decoration-none">Stellarium</a></li>
+                                        <li><a href="https://celestia.space/" title="3D симулятор космоса" target="_blank" class="text-decoration-none">Celestia</a></li>
+                                        <li><a href="https://www.worldwidetelescope.org/" title="Виртуальный телескоп" target="_blank" class="text-decoration-none">WorldWide Telescope</a></li>
+                                    </ol>
+                                </div>
+                            </div>
+                            <div class="mt-3">
+                                <p class="mb-0">
+                                    21) <a href="ftp://user:password@ftp.example.com/files/astronomy-data.txt" class="text-decoration-none">Ссылка на файл на сервере FTP с авторизацией</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="planets" class="mb-4 mb-md-5">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="mb-3 mb-md-4">Сравнение планет Солнечной системы</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th colspan="2">Планета</th>
+                                    <th>Тип</th>
+                                    <th>Характеристики</th>
+                                </tr>
+                                <tr>
+                                    <th>Название</th>
+                                    <th>Расстояние от Солнца</th>
+                                    <th><!-- тип (rowspan в tbody) --></th>
+                                    <th>Особенности</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Меркурий</strong></td>
+                                    <td>58 млн км</td>
+                                    <td rowspan="2">Планеты земной группы</td>
+                                    <td>Самая близкая к Солнцу, нет атмосферы</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Венера</strong></td>
+                                    <td>108 млн км</td>
+                                    <td>Самая горячая планета, плотная атмосфера</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Земля</strong></td>
+                                    <td>150 млн км</td>
+                                    <td rowspan="2">Планеты земной группы</td>
+                                    <td>Единственная планета с жизнью</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Марс</strong></td>
+                                    <td>228 млн км</td>
+                                    <td>Красная планета, полярные шапки</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Юпитер</strong></td>
+                                    <td>778 млн км</td>
+                                    <td rowspan="2">Газовые гиганты</td>
+                                    <td>Самая большая планета, Большое красное пятно</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Сатурн</strong></td>
+                                    <td>1,4 млрд км</td>
+                                    <td>Красивые кольца, низкая плотность</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Уран</strong></td>
+                                    <td>2,9 млрд км</td>
+                                    <td rowspan="2">Ледяные гиганты</td>
+                                    <td>Вращается на боку, ледяные кольца</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Нептун</strong></td>
+                                    <td>4,5 млрд км</td>
+                                    <td>Самые сильные ветры в Солнечной системе</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="fragment" class="mb-4 mb-md-5">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="mb-3 mb-md-4">Регистрация в астрономическом сообществе</h2>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <form action="#" method="post">
+                                <div class="row">
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <label for="fio" class="form-label">ФИО</label>
+                                        <input type="text" class="form-control" id="fio" name="fio" placeholder="Иванов Иван Иванович" required>
+                                    </div>
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <label for="phone" class="form-label">Телефон</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone" placeholder="+7........" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" required>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <label for="email" class="form-label">E-mail</label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="name@example.com" required>
+                                    </div>
+                                    <div class="col-12 col-md-6 mb-3">
+                                        <label for="dob" class="form-label">Дата рождения</label>
+                                        <input type="date" class="form-control" id="dob" name="dob" required>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Пол</label>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="gender" id="male" value="male" required>
+                                            <label class="form-check-label" for="male">Мужской</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="gender" id="female" value="female">
+                                            <label class="form-check-label" for="female">Женский</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="gender" id="other" value="other">
+                                            <label class="form-check-label" for="other">Другое</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="interests" class="form-label">Области интересов в астрономии</label>
+                                    <select id="interests" name="interests" class="form-select" multiple size="6" required>
+                                        <option value="planets">Планеты Солнечной системы</option>
+                                        <option value="exoplanets">Экзопланеты</option>
+                                        <option value="stars">Звезды и звездообразование</option>
+                                        <option value="galaxies">Галактики</option>
+                                        <option value="cosmology">Космология</option>
+                                        <option value="observations">Наблюдательная астрономия</option>
+                                        <option value="space-missions">Космические миссии</option>
+                                        <option value="telescopes">Телескопы и инструменты</option>
+                                        <option value="astrophysics">Астрофизика</option>
+                                        <option value="astrobiology">Астробиология</option>
+                                        <option value="space-exploration">Исследование космоса</option>
+                                    </select>
+                                    <div class="form-text">Удерживайте Ctrl (Windows) или ⌘ (macOS) для выбора нескольких вариантов.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="bio" class="form-label">О себе и интересах в астрономии</label>
+                                    <textarea class="form-control" id="bio" name="bio" rows="4" placeholder="Расскажите о своем опыте в астрономии, любимых объектах наблюдения или исследованиях"></textarea>
+                                </div>
+
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="agree" name="agree" required>
+                                        <label class="form-check-label" for="agree">
+                                            Согласен(а) с <a href="/privacy" class="text-decoration-none">политикой конфиденциальности</a> и <a href="/terms" class="text-decoration-none">условиями использования</a>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                                    <button type="submit" class="btn btn-primary px-4">Зарегистрироваться</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6">
+                    <h5>Астрономический портал</h5>
+                    <p class="mb-0">Исследуйте тайны Вселенной вместе с нами</p>
+                </div>
+                <div class="col-12 col-md-6 text-md-end">
+                    <p class="mb-0">&copy; 2025 Астрономический портал. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    
+    <script>
+        // Валидация номера телефона
+        document.getElementById('phone').addEventListener('input', function() {
+            this.value = this.value.replace(/\D/g, '').slice(0, 10);
+        });
+    </script>
+
+</body>
+</html>
